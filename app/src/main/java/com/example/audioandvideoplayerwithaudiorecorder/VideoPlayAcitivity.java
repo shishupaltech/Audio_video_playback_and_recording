@@ -35,7 +35,7 @@ public class VideoPlayAcitivity extends AppCompatActivity {
         mediaController = new MediaController(this);
         mediaController.setAnchorView(videoView);
         videoView.setMediaController(mediaController);
-        String rawPath = "android.resource://"+getPackageName()+"/"+R.raw.shishupal;
+        String rawPath = "android.resource://"+getPackageName()+"/"+R.raw.small;
         playVideo.setOnClickListener(v->{
             Uri uri = Uri.parse(rawPath);
             videoView.setVideoURI(uri);
